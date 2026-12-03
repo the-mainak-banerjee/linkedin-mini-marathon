@@ -691,7 +691,7 @@ body.has-cart footer .wrap{padding-bottom:calc(32px + 84px + env(safe-area-inset
     </div>
     <div class="addall-row">
       <button type="button" class="btn addall" id="add-all">Add all 6 sessions to cart</button>
-      <span class="addall-note" id="add-all-note">4 free + 2 deep dives · ₹320 total</span>
+      <span class="addall-note" id="add-all-note">Pick any session you like. Free sessions are free to join on their own, no payment needed.</span>
     </div>
 
     <div class="tl" id="tl">
@@ -1309,7 +1309,7 @@ body.has-cart footer .wrap{padding-bottom:calc(32px + 84px + env(safe-area-inset
     const allIn = ALL.every(k => cart.includes(k));
     addAll.classList.toggle('done', allIn);
     addAll.textContent = allIn ? '✓ All 6 sessions in your cart' : 'Add all 6 sessions to cart';
-    document.getElementById('add-all-note').textContent = allIn ? 'Tap to see your cart' : '4 free + 2 deep dives · ' + RS + (2 * paidPrice()) + ' total';
+    document.getElementById('add-all-note').textContent = allIn ? 'Tap to see your cart' : 'Pick any session you like. Free sessions are free to join on their own, no payment needed.';
     const list = document.getElementById('sheet-list');
     list.innerHTML = keys.length ? '' : '<li class="sh-empty">No sessions yet. Add the ones you want to join.</li>';
     keys.forEach(k => {
