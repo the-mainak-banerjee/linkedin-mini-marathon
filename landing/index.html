@@ -513,6 +513,11 @@ body.has-cart footer .wrap{padding-bottom:calc(32px + 84px + env(safe-area-inset
 .tcard .who2{display:flex;align-items:center;gap:12px}
 .tcard .who2 .n{font-family:var(--head);font-weight:700;color:var(--ink)}
 .tcard .who2 .r{font-size:14px;color:var(--muted)}
+.tcard .who2 .tav{width:48px;height:48px;flex:none;border-radius:50%;object-fit:cover;background:#EAF1FB;box-shadow:0 0 0 2px var(--white),0 0 0 3px var(--border)}
+.tcard .who2 .tq-flag{margin-left:auto;flex:none;width:26px;height:18px;border-radius:3px;overflow:hidden;box-shadow:0 0 0 1px rgba(17,17,17,.12);display:block}
+.tcard .who2 .tq-flag svg,.tcard .who2 .tq-li svg{display:block;width:100%;height:100%}
+.tcard .who2 .tq-li{flex:none;width:22px;height:22px;border-radius:4px;display:block;margin-left:-2px}
+.tcard .who2 .tq-li:hover{opacity:.85}
 @media (max-width:900px){.tgrid{grid-template-columns:1fr;max-width:460px;margin:0 auto}}</style>
 
 <!-- ============ NAV ============ -->
@@ -1005,13 +1010,13 @@ body.has-cart footer .wrap{padding-bottom:calc(32px + 84px + env(safe-area-inset
     </div>
     <div class="tgrid">
       <article class="card tcard">
-        <button type="button" class="tvideo" data-video="Rohit" aria-label="Play Rohit's video testimonial">
+        <button type="button" class="tvideo" data-video="Rohith" aria-label="Play Rohith's video testimonial">
           <span class="vplay"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="#111"/></svg></span>
           <span class="vlabel">Video coming soon</span>
         </button>
         <div class="tbody">
-          <p class="tquote">&ldquo;A short line from Rohit about the marathon goes here.&rdquo;</p>
-          <div class="who2"><div class="initials">R</div><div><div class="n">Rohit <span class="ph-tag">Placeholder</span></div><div class="r">Role or headline goes here</div></div></div>
+          <p class="tquote">&ldquo;I started posting with the right strategy, got more visible, and landed two job opportunities on LinkedIn.&rdquo;</p>
+          <div class="who2"><img class="tav" src="assets/faces/rohith.png" alt=""><div><div class="n">Rohith Ganesh</div><div class="r">BI Analyst</div></div><i class="tq-flag" role="img" aria-label="United Kingdom" title="United Kingdom"><svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#012169"/><path d="M0 0l30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0l30 20M30 0L0 20" stroke="#C8102E" stroke-width="1.4"/><path d="M15 0v20M0 10h30" stroke="#fff" stroke-width="6"/><path d="M15 0v20M0 10h30" stroke="#C8102E" stroke-width="3.4"/></svg></i><a class="tq-li" href="https://www.linkedin.com/in/rohithganesh/" target="_blank" rel="noopener" aria-label="Rohith Ganesh on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="4" fill="#0A66C2"/><path fill="#fff" d="M7.1 9.5H4.6V19h2.5V9.5zM5.85 8.4a1.45 1.45 0 1 0 0-2.9 1.45 1.45 0 0 0 0 2.9zM19.4 13.8c0-2.6-1.4-4.5-3.9-4.5-1.2 0-2.1.6-2.5 1.3V9.5h-2.4V19h2.5v-4.9c0-1.3.5-2.3 1.7-2.3 1.2 0 1.6.9 1.6 2.3V19h2.5v-5.2z"/></svg></a></div>
         </div>
       </article>
       <article class="card tcard">
@@ -1020,18 +1025,18 @@ body.has-cart footer .wrap{padding-bottom:calc(32px + 84px + env(safe-area-inset
           <span class="vlabel">Video coming soon</span>
         </button>
         <div class="tbody">
-          <p class="tquote">&ldquo;A short line from Saranya about the marathon goes here.&rdquo;</p>
-          <div class="who2"><div class="initials">S</div><div><div class="n">Saranya <span class="ph-tag">Placeholder</span></div><div class="r">Role or headline goes here</div></div></div>
+          <p class="tquote">&ldquo;I got two recruiter calls for data analyst roles, and my connections tell me my posts are useful.&rdquo;</p>
+          <div class="who2"><img class="tav" src="assets/faces/saranya.png" alt=""><div><div class="n">Saranya Mohanamoorthi</div><div class="r">IT Business Analyst</div></div><i class="tq-flag" role="img" aria-label="United Kingdom" title="United Kingdom"><svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#012169"/><path d="M0 0l30 20M30 0L0 20" stroke="#fff" stroke-width="4"/><path d="M0 0l30 20M30 0L0 20" stroke="#C8102E" stroke-width="1.4"/><path d="M15 0v20M0 10h30" stroke="#fff" stroke-width="6"/><path d="M15 0v20M0 10h30" stroke="#C8102E" stroke-width="3.4"/></svg></i><a class="tq-li" href="https://www.linkedin.com/in/sara-mithzz/" target="_blank" rel="noopener" aria-label="Saranya Mohanamoorthi on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="4" fill="#0A66C2"/><path fill="#fff" d="M7.1 9.5H4.6V19h2.5V9.5zM5.85 8.4a1.45 1.45 0 1 0 0-2.9 1.45 1.45 0 0 0 0 2.9zM19.4 13.8c0-2.6-1.4-4.5-3.9-4.5-1.2 0-2.1.6-2.5 1.3V9.5h-2.4V19h2.5v-4.9c0-1.3.5-2.3 1.7-2.3 1.2 0 1.6.9 1.6 2.3V19h2.5v-5.2z"/></svg></a></div>
         </div>
       </article>
       <article class="card tcard">
-        <button type="button" class="tvideo" data-video="Muhammad" aria-label="Play Muhammad's video testimonial">
+        <button type="button" class="tvideo" data-video="Mohamed" aria-label="Play Mohamed's video testimonial">
           <span class="vplay"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="#111"/></svg></span>
           <span class="vlabel">Video coming soon</span>
         </button>
         <div class="tbody">
-          <p class="tquote">&ldquo;A short line from Muhammad about the marathon goes here.&rdquo;</p>
-          <div class="who2"><div class="initials">M</div><div><div class="n">Muhammad <span class="ph-tag">Placeholder</span></div><div class="r">Role or headline goes here</div></div></div>
+          <p class="tquote">&ldquo;An optimised profile gave me credibility. People at my target companies started replying, and that led me to my job.&rdquo;</p>
+          <div class="who2"><img class="tav" src="assets/faces/mohammed.png" alt=""><div><div class="n">Mohamed Basharul Khan</div><div class="r">Solution Analyst</div></div><i class="tq-flag" role="img" aria-label="India" title="India"><svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#fff"/><rect width="30" height="6.67" fill="#FF9933"/><rect y="13.33" width="30" height="6.67" fill="#138808"/><circle cx="15" cy="10" r="2.6" fill="none" stroke="#000080" stroke-width=".8"/></svg></i><a class="tq-li" href="https://www.linkedin.com/in/mohamed-basharul-khan/" target="_blank" rel="noopener" aria-label="Mohamed Basharul Khan on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="4" fill="#0A66C2"/><path fill="#fff" d="M7.1 9.5H4.6V19h2.5V9.5zM5.85 8.4a1.45 1.45 0 1 0 0-2.9 1.45 1.45 0 0 0 0 2.9zM19.4 13.8c0-2.6-1.4-4.5-3.9-4.5-1.2 0-2.1.6-2.5 1.3V9.5h-2.4V19h2.5v-4.9c0-1.3.5-2.3 1.7-2.3 1.2 0 1.6.9 1.6 2.3V19h2.5v-5.2z"/></svg></a></div>
         </div>
       </article>
     </div>
@@ -1342,6 +1347,7 @@ body.has-cart footer .wrap{padding-bottom:calc(32px + 84px + env(safe-area-inset
     save(); render(); say('All 6 sessions added to your cart');
   });
   document.querySelectorAll('.tvideo').forEach(v => v.addEventListener('click', () => say(v.dataset.video + "'s video will be added here soon.")));
+  document.querySelectorAll('.tq-li[href="#"]').forEach(l => l.addEventListener('click', e => { e.preventDefault(); say('LinkedIn profile link coming soon.'); }));
   ['cb-register','sheet-register'].forEach(id => document.getElementById(id).addEventListener('click', () => say('Registration opens soon. Your sessions are saved in the cart.')));
   render();
 })();
