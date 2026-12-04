@@ -518,7 +518,17 @@ body.has-cart footer .wrap{padding-bottom:calc(32px + 84px + env(safe-area-inset
 .tcard .who2 .tq-flag svg,.tcard .who2 .tq-li svg{display:block;width:100%;height:100%}
 .tcard .who2 .tq-li{flex:none;width:22px;height:22px;border-radius:4px;display:block;margin-left:-2px}
 .tcard .who2 .tq-li:hover{opacity:.85}
-@media (max-width:900px){.tgrid{grid-template-columns:1fr;max-width:460px;margin:0 auto}}</style>
+@media (max-width:900px){.tgrid{grid-template-columns:1fr;max-width:460px;margin:0 auto}}
+/* Registered count on each session */
+.reg{display:flex;align-items:center;gap:10px;font-size:14.5px;color:var(--muted)}
+.reg-dots{display:flex}
+.reg-dots span{width:26px;height:26px;border-radius:50%;border:2px solid var(--white);overflow:hidden;display:grid;place-items:center;margin-left:-8px}
+.reg-dots span:first-child{margin-left:0}
+.reg-dots svg{width:100%;height:100%;transform:translateY(2px)}
+.reg-dots .b{background:var(--blue);color:rgba(255,255,255,.85)}
+.reg-dots .y{background:var(--yellow);color:rgba(17,17,17,.5)}
+.reg-dots .k{background:var(--ink);color:rgba(255,255,255,.7)}
+.reg-t b{color:var(--ink);font-weight:700}</style>
 
 <!-- ============ NAV ============ -->
 <div class="navwrap" id="navwrap">
@@ -709,6 +719,7 @@ body.has-cart footer .wrap{padding-bottom:calc(32px + 84px + env(safe-area-inset
           <div class="top"><span class="caps">Session 1</span><span class="tright"><span class="price free">FREE</span><button class="chev" type="button" aria-label="Show or hide session details" aria-expanded="true"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button></span></div>
           <h3>Live LinkedIn <em>Profile Audit</em></h3>
           <p class="line">People like your post, click through to your profile, and get lost. Let's fix that.</p>
+          <div class="reg" data-session="1"><span class="reg-dots"><span class="b"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="14" r="6.5" fill="currentColor"/><path d="M5.5 33c1.6-6.8 6.6-10.5 12.5-10.5S28.9 26.2 30.5 33z" fill="currentColor"/></svg></span><span class="y"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="14" r="6.5" fill="currentColor"/><path d="M5.5 33c1.6-6.8 6.6-10.5 12.5-10.5S28.9 26.2 30.5 33z" fill="currentColor"/></svg></span><span class="k"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="14" r="6.5" fill="currentColor"/><path d="M5.5 33c1.6-6.8 6.6-10.5 12.5-10.5S28.9 26.2 30.5 33z" fill="currentColor"/></svg></span></span><span class="reg-t">Be among the first to register</span></div>
           <div class="sbody"><div class="sin">
           <ul class="takes">
             <li>Banner, Headline, About, Featured and Experience, section by section</li>
@@ -731,6 +742,7 @@ body.has-cart footer .wrap{padding-bottom:calc(32px + 84px + env(safe-area-inset
           <div class="top"><span class="caps">Session 2 · Deep dive</span><span class="tright"><span class="price">₹160</span><button class="chev" type="button" aria-label="Show or hide session details" aria-expanded="true"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button></span></div>
           <h3>Personal Branding Using the <em>WIN Framework</em></h3>
           <p class="line">Stop posting randomly. Start building a brand people remember.</p>
+          <div class="reg" data-session="2"><span class="reg-dots"><span class="b"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="14" r="6.5" fill="currentColor"/><path d="M5.5 33c1.6-6.8 6.6-10.5 12.5-10.5S28.9 26.2 30.5 33z" fill="currentColor"/></svg></span><span class="y"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="14" r="6.5" fill="currentColor"/><path d="M5.5 33c1.6-6.8 6.6-10.5 12.5-10.5S28.9 26.2 30.5 33z" fill="currentColor"/></svg></span><span class="k"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="14" r="6.5" fill="currentColor"/><path d="M5.5 33c1.6-6.8 6.6-10.5 12.5-10.5S28.9 26.2 30.5 33z" fill="currentColor"/></svg></span></span><span class="reg-t">Be among the first to register</span></div>
           <div class="sbody"><div class="sin">
           <ul class="takes">
             <li>Use the KYN framework to figure out who you need in your network</li>
@@ -753,6 +765,7 @@ body.has-cart footer .wrap{padding-bottom:calc(32px + 84px + env(safe-area-inset
           <div class="top"><span class="caps">Session 3</span><span class="tright"><span class="price free">FREE</span><button class="chev" type="button" aria-label="Show or hide session details" aria-expanded="true"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button></span></div>
           <h3>What <em>30 Days of Posting</em> Did to My Career</h3>
           <p class="line">Results don't show up on day 5. They show up for the people who don't quit.</p>
+          <div class="reg" data-session="3"><span class="reg-dots"><span class="b"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="14" r="6.5" fill="currentColor"/><path d="M5.5 33c1.6-6.8 6.6-10.5 12.5-10.5S28.9 26.2 30.5 33z" fill="currentColor"/></svg></span><span class="y"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="14" r="6.5" fill="currentColor"/><path d="M5.5 33c1.6-6.8 6.6-10.5 12.5-10.5S28.9 26.2 30.5 33z" fill="currentColor"/></svg></span><span class="k"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="14" r="6.5" fill="currentColor"/><path d="M5.5 33c1.6-6.8 6.6-10.5 12.5-10.5S28.9 26.2 30.5 33z" fill="currentColor"/></svg></span></span><span class="reg-t">Be among the first to register</span></div>
           <div class="sbody"><div class="sin">
           <ul class="takes">
             <li>How to stay consistent when nothing seems to be working</li>
@@ -775,6 +788,7 @@ body.has-cart footer .wrap{padding-bottom:calc(32px + 84px + env(safe-area-inset
           <div class="top"><span class="caps">Session 4</span><span class="tright"><span class="price free">FREE</span><button class="chev" type="button" aria-label="Show or hide session details" aria-expanded="true"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button></span></div>
           <h3>Power of <em>Commenting</em></h3>
           <p class="line">Your next follower might not come from your post. It might come from your comment.</p>
+          <div class="reg" data-session="4"><span class="reg-dots"><span class="b"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="14" r="6.5" fill="currentColor"/><path d="M5.5 33c1.6-6.8 6.6-10.5 12.5-10.5S28.9 26.2 30.5 33z" fill="currentColor"/></svg></span><span class="y"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="14" r="6.5" fill="currentColor"/><path d="M5.5 33c1.6-6.8 6.6-10.5 12.5-10.5S28.9 26.2 30.5 33z" fill="currentColor"/></svg></span><span class="k"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="14" r="6.5" fill="currentColor"/><path d="M5.5 33c1.6-6.8 6.6-10.5 12.5-10.5S28.9 26.2 30.5 33z" fill="currentColor"/></svg></span></span><span class="reg-t">Be among the first to register</span></div>
           <div class="sbody"><div class="sin">
           <ul class="takes">
             <li>The LEARN framework for comments that add value instead of “Great post!”</li>
@@ -797,6 +811,7 @@ body.has-cart footer .wrap{padding-bottom:calc(32px + 84px + env(safe-area-inset
           <div class="top"><span class="caps">Session 5 · Advanced</span><span class="tright"><span class="price free">FREE</span><button class="chev" type="button" aria-label="Show or hide session details" aria-expanded="true"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button></span></div>
           <h3>BTS of LinkedIn Content &amp; <em>Image Generation</em></h3>
           <p class="line">Frameworks give you the map. This session shows you how to actually drive.</p>
+          <div class="reg" data-session="5"><span class="reg-dots"><span class="b"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="14" r="6.5" fill="currentColor"/><path d="M5.5 33c1.6-6.8 6.6-10.5 12.5-10.5S28.9 26.2 30.5 33z" fill="currentColor"/></svg></span><span class="y"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="14" r="6.5" fill="currentColor"/><path d="M5.5 33c1.6-6.8 6.6-10.5 12.5-10.5S28.9 26.2 30.5 33z" fill="currentColor"/></svg></span><span class="k"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="14" r="6.5" fill="currentColor"/><path d="M5.5 33c1.6-6.8 6.6-10.5 12.5-10.5S28.9 26.2 30.5 33z" fill="currentColor"/></svg></span></span><span class="reg-t">Be among the first to register</span></div>
           <div class="sbody"><div class="sin">
           <ul class="takes">
             <li>Pick the right structure and format so people engage and comment</li>
@@ -819,6 +834,7 @@ body.has-cart footer .wrap{padding-bottom:calc(32px + 84px + env(safe-area-inset
           <div class="top"><span class="caps">Session 6 · Deep dive</span><span class="tright"><span class="price">₹160</span><button class="chev" type="button" aria-label="Show or hide session details" aria-expanded="true"><svg viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></button></span></div>
           <h3>The Perfect <em>DM Framework</em>: From Seen to Replied</h3>
           <p class="line">Your DM is your first impression. Make it one they reply to.</p>
+          <div class="reg" data-session="6"><span class="reg-dots"><span class="b"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="14" r="6.5" fill="currentColor"/><path d="M5.5 33c1.6-6.8 6.6-10.5 12.5-10.5S28.9 26.2 30.5 33z" fill="currentColor"/></svg></span><span class="y"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="14" r="6.5" fill="currentColor"/><path d="M5.5 33c1.6-6.8 6.6-10.5 12.5-10.5S28.9 26.2 30.5 33z" fill="currentColor"/></svg></span><span class="k"><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="14" r="6.5" fill="currentColor"/><path d="M5.5 33c1.6-6.8 6.6-10.5 12.5-10.5S28.9 26.2 30.5 33z" fill="currentColor"/></svg></span></span><span class="reg-t">Be among the first to register</span></div>
           <div class="sbody"><div class="sin">
           <ul class="takes">
             <li>What to do before you DM, so you're not messaging a stranger cold</li>
@@ -1348,6 +1364,19 @@ body.has-cart footer .wrap{padding-bottom:calc(32px + 84px + env(safe-area-inset
   });
   document.querySelectorAll('.tvideo').forEach(v => v.addEventListener('click', () => say(v.dataset.video + "'s video will be added here soon.")));
   document.querySelectorAll('.tq-li[href="#"]').forEach(l => l.addEventListener('click', e => { e.preventDefault(); say('LinkedIn profile link coming soon.'); }));
+  /* ---------- Registered counts ----------
+     Fill REG from Luma (session number -> people registered).
+     A session with no number shows "Be among the first to register". */
+  /* DUMMY numbers for now. Replace with real Luma counts before launch. */
+  const REG = {1: 46, 2: 28, 3: 39, 4: 34, 5: 31, 6: 22};
+  document.querySelectorAll('.reg').forEach(el => {
+    const c = REG[el.dataset.session], t = el.querySelector('.reg-t');
+    if (typeof c === 'number' && c > 0) {
+      t.textContent = '';
+      const b = document.createElement('b'); b.textContent = c.toLocaleString('en-IN');
+      t.append(b, c === 1 ? ' person registered' : ' people registered');
+    }
+  });
   ['cb-register','sheet-register'].forEach(id => document.getElementById(id).addEventListener('click', () => say('Registration opens soon. Your sessions are saved in the cart.')));
   render();
 })();

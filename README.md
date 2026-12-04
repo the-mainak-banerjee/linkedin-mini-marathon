@@ -76,6 +76,9 @@ All colours are CSS variables at the top of the `<style>` block.
 - [ ] **D-Day card:** write the full description for "The Second Income Project" cohort.
 - [ ] **Bhawin's photo:** get a higher-resolution photo. The current one is 537×444 and looks soft at full hero size.
 - [ ] **After 5 December:** update the static ₹160 text to ₹250, or drive it from the same date rule.
+- [ ] **Show live registration counts from Luma:** each session card has a "people registered" line (`.reg`, with `data-session="1"` to `"6"`).
+  - The script reads counts from the `REG` object. **Right now it holds dummy numbers (46, 28, 39, 34, 31, 22). They are not real.** Replace them with real Luma counts before launch, and never ship the samples. Sessions without a number show "Be among the first to register".
+  - Fill `REG` from each Luma event's guest count, using only approved guests, and refresh it on a schedule or at page load through your own backend. Don't call Luma from the browser with an API key.
 - [ ] **Close each session 1 hour before it starts:** on each event day, from 7 PM IST (sessions start at 8 PM IST), disable that session's **Add to cart** button and show a label like "Registration closed" instead.
   - **What stays as is:** the "Register now" buttons in the header and hero.
   - **Other sessions:** they stay open until their own cut-off.
